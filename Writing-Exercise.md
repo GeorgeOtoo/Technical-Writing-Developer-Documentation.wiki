@@ -1,19 +1,49 @@
 # Customer Verbs
-* [Create Customer](##Create-Customer)
-* [Delete Customer](##Delete-Customer)
-* [Get Customer](##Get-Customer)
-* [Get Customer by ID](##Get-Customer-by-ID)
-* [Update Customer](##Update-Customer)
+
+* [Create Customer](#Create-Customer)
+* [Delete Customer](#Delete-Customer)
+* [Get Customer](#Get-Customer)
+* [Get Customer by ID](#Get-Customer-by-ID)
+* [Update Customer](#Update-Customer)
 
 ---
 
 # Customers
 A Customer is any company to which you sell goods and services.
 
-Customer information is used by other Sage Intacct applications--not only for record-keeping purposes, but also for printing names and addresses on forms, such as invoices, and for determining the shipping address so that sales tax can be computed correctly.
+Other Sage Intacct applications use customer information -- not only for record-keeping purposes, but also for printing names and addresses on forms, such as invoices, and determining the shipping address so that sales tax can be computed correctly.
+
+---
+
+## Get Customer <a name="Get-Customer"></a>
+
+### `read`
+#### Parameters
+
+  
+
+| Name | Required | Type | Description |
+--- | --- | --- | ---
+| object | Required | string | Use `CUSTOMER` |
+| keys | Required | string | Comma-separated list of customer `RECORDNO` to get |
 
 
-## Create Customer
+---
+
+## Get Customer by ID <a name="Get-Customer-by-ID"></a>
+
+### `readByName`
+
+#### Parameters
+
+| Name | Required | Type | Description |
+--- | --- | --- | ---
+| object | Required | string | Use `CUSTOMER` |
+| keys | Required | string | Comma-separated list of customer `CUSTOMERID` to get |
+
+---
+
+## Create Customer <a name="Create-Customer"></a>
 
 ### `create`
 
@@ -78,7 +108,7 @@ Customer information is used by other Sage Intacct applications--not only for re
 
 ---  
 
-## Updating Customer
+## Update Customer <a name="Update-Customer"></a>
 
 ### `update`
 
@@ -144,7 +174,7 @@ Customer information is used by other Sage Intacct applications--not only for re
 
 ---
 
-## Delete Customer
+## Delete Customer <a name="Delete-Customer"></a>
 
 ### `delete`
 
@@ -157,3 +187,7 @@ Customer information is used by other Sage Intacct applications--not only for re
 | keys | Required | string | Comma-separated list of customer `RECORDNO` to delete |
 
 ---
+
+<!-- I decided to include a table of contents to make it easier to navigate the page  -->
+<!-- I did research on how to create tables and this syntax approach rendered it correctly -->
+

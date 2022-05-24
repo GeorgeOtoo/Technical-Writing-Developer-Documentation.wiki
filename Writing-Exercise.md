@@ -143,3 +143,17 @@ Customer information is used by other Sage Intacct applications--not only for re
 | ISOCOUNTRYCODE | Optional | string | ISO country code. When ISO country codes are enabled in a company, both `COUNTRY` and `ISOCOUNTRYCODE` must be provided. |
 
 ---
+
+## Delete Customer
+
+### `delete`
+
+#### Parameters
+
+
+| Name | Required | Type | Description |
+--- | --- | --- | ---
+| object | Required | string | Use `CUSTOMER` |
+| keys | Required | string | Comma-separated list of customer `RECORDNO` to delete |
+
+---
